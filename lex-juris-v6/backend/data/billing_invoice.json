@@ -1,0 +1,802 @@
+[
+  {
+    "ID_Invoice": "INV-0001",
+    "ID_Perkara": "PRK-0077",
+    "Nominal_Tagihan": 9600000,
+    "Tanggal_Invoice": "2025-11-22",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0002",
+    "ID_Perkara": "PRK-0065",
+    "Nominal_Tagihan": 14500000,
+    "Tanggal_Invoice": "2026-03-03",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0003",
+    "ID_Perkara": "PRK-0014",
+    "Nominal_Tagihan": 8400000,
+    "Tanggal_Invoice": "2025-08-10",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0004",
+    "ID_Perkara": "PRK-0098",
+    "Nominal_Tagihan": 6300000,
+    "Tanggal_Invoice": "2025-08-01",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0005",
+    "ID_Perkara": "PRK-0072",
+    "Nominal_Tagihan": 3250000,
+    "Tanggal_Invoice": "2026-01-05",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0006",
+    "ID_Perkara": "PRK-0035",
+    "Nominal_Tagihan": 11850000,
+    "Tanggal_Invoice": "2025-11-29",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0007",
+    "ID_Perkara": "PRK-0024",
+    "Nominal_Tagihan": 30500000,
+    "Tanggal_Invoice": "2025-08-05",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0008",
+    "ID_Perkara": "PRK-0019",
+    "Nominal_Tagihan": 17250000,
+    "Tanggal_Invoice": "2026-04-05",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0009",
+    "ID_Perkara": "PRK-0054",
+    "Nominal_Tagihan": 16449999,
+    "Tanggal_Invoice": "2025-11-28",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0010",
+    "ID_Perkara": "PRK-0040",
+    "Nominal_Tagihan": 900000,
+    "Tanggal_Invoice": "2025-08-04",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0011",
+    "ID_Perkara": "PRK-0020",
+    "Nominal_Tagihan": 2500000,
+    "Tanggal_Invoice": "2026-04-26",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0012",
+    "ID_Perkara": "PRK-0057",
+    "Nominal_Tagihan": 10500000,
+    "Tanggal_Invoice": "2025-09-15",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0013",
+    "ID_Perkara": "PRK-0035",
+    "Nominal_Tagihan": 39500000,
+    "Tanggal_Invoice": "2025-09-01",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0014",
+    "ID_Perkara": "PRK-0056",
+    "Nominal_Tagihan": 19500000,
+    "Tanggal_Invoice": "2025-12-27",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0015",
+    "ID_Perkara": "PRK-0086",
+    "Nominal_Tagihan": 2700000,
+    "Tanggal_Invoice": "2026-04-28",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0016",
+    "ID_Perkara": "PRK-0077",
+    "Nominal_Tagihan": 16000000,
+    "Tanggal_Invoice": "2026-05-18",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0017",
+    "ID_Perkara": "PRK-0028",
+    "Nominal_Tagihan": 14500000,
+    "Tanggal_Invoice": "2026-01-11",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0018",
+    "ID_Perkara": "PRK-0016",
+    "Nominal_Tagihan": 16000000,
+    "Tanggal_Invoice": "2025-09-09",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0019",
+    "ID_Perkara": "PRK-0017",
+    "Nominal_Tagihan": 13650000,
+    "Tanggal_Invoice": "2025-08-22",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0020",
+    "ID_Perkara": "PRK-0072",
+    "Nominal_Tagihan": 1950000,
+    "Tanggal_Invoice": "2026-04-15",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0021",
+    "ID_Perkara": "PRK-0006",
+    "Nominal_Tagihan": 7000000,
+    "Tanggal_Invoice": "2026-05-12",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0022",
+    "ID_Perkara": "PRK-0041",
+    "Nominal_Tagihan": 13300000,
+    "Tanggal_Invoice": "2025-08-01",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0023",
+    "ID_Perkara": "PRK-0082",
+    "Nominal_Tagihan": 6650000,
+    "Tanggal_Invoice": "2025-12-24",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0024",
+    "ID_Perkara": "PRK-0003",
+    "Nominal_Tagihan": 8700000,
+    "Tanggal_Invoice": "2026-02-23",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0025",
+    "ID_Perkara": "PRK-0047",
+    "Nominal_Tagihan": 6000000,
+    "Tanggal_Invoice": "2025-10-10",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0026",
+    "ID_Perkara": "PRK-0056",
+    "Nominal_Tagihan": 27300000,
+    "Tanggal_Invoice": "2025-08-26",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0027",
+    "ID_Perkara": "PRK-0040",
+    "Nominal_Tagihan": 900000,
+    "Tanggal_Invoice": "2026-01-28",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0028",
+    "ID_Perkara": "PRK-0010",
+    "Nominal_Tagihan": 6500000,
+    "Tanggal_Invoice": "2025-08-23",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0029",
+    "ID_Perkara": "PRK-0045",
+    "Nominal_Tagihan": 8000000,
+    "Tanggal_Invoice": "2026-01-21",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0030",
+    "ID_Perkara": "PRK-0033",
+    "Nominal_Tagihan": 6000000,
+    "Tanggal_Invoice": "2026-02-22",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0031",
+    "ID_Perkara": "PRK-0010",
+    "Nominal_Tagihan": 13000000,
+    "Tanggal_Invoice": "2025-09-11",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0032",
+    "ID_Perkara": "PRK-0098",
+    "Nominal_Tagihan": 14699999,
+    "Tanggal_Invoice": "2025-08-05",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0033",
+    "ID_Perkara": "PRK-0041",
+    "Nominal_Tagihan": 19000000,
+    "Tanggal_Invoice": "2025-10-08",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0034",
+    "ID_Perkara": "PRK-0057",
+    "Nominal_Tagihan": 4500000,
+    "Tanggal_Invoice": "2026-01-01",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0035",
+    "ID_Perkara": "PRK-0065",
+    "Nominal_Tagihan": 7250000,
+    "Tanggal_Invoice": "2025-12-14",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0036",
+    "ID_Perkara": "PRK-0005",
+    "Nominal_Tagihan": 4250000,
+    "Tanggal_Invoice": "2025-11-14",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0037",
+    "ID_Perkara": "PRK-0083",
+    "Nominal_Tagihan": 19500000,
+    "Tanggal_Invoice": "2025-09-04",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0038",
+    "ID_Perkara": "PRK-0075",
+    "Nominal_Tagihan": 16750000,
+    "Tanggal_Invoice": "2025-10-03",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0039",
+    "ID_Perkara": "PRK-0078",
+    "Nominal_Tagihan": 16800000,
+    "Tanggal_Invoice": "2025-09-07",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0040",
+    "ID_Perkara": "PRK-0058",
+    "Nominal_Tagihan": 10750000,
+    "Tanggal_Invoice": "2025-11-27",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0041",
+    "ID_Perkara": "PRK-0083",
+    "Nominal_Tagihan": 39000000,
+    "Tanggal_Invoice": "2026-05-01",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0042",
+    "ID_Perkara": "PRK-0057",
+    "Nominal_Tagihan": 10500000,
+    "Tanggal_Invoice": "2025-08-26",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0043",
+    "ID_Perkara": "PRK-0048",
+    "Nominal_Tagihan": 7650000,
+    "Tanggal_Invoice": "2025-11-04",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0044",
+    "ID_Perkara": "PRK-0087",
+    "Nominal_Tagihan": 9750000,
+    "Tanggal_Invoice": "2025-12-01",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0045",
+    "ID_Perkara": "PRK-0013",
+    "Nominal_Tagihan": 8049999,
+    "Tanggal_Invoice": "2025-12-27",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0046",
+    "ID_Perkara": "PRK-0085",
+    "Nominal_Tagihan": 29500000,
+    "Tanggal_Invoice": "2025-12-02",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0047",
+    "ID_Perkara": "PRK-0085",
+    "Nominal_Tagihan": 29500000,
+    "Tanggal_Invoice": "2025-11-23",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0048",
+    "ID_Perkara": "PRK-0090",
+    "Nominal_Tagihan": 13300000,
+    "Tanggal_Invoice": "2026-03-16",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0049",
+    "ID_Perkara": "PRK-0072",
+    "Nominal_Tagihan": 4550000,
+    "Tanggal_Invoice": "2025-12-04",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0050",
+    "ID_Perkara": "PRK-0090",
+    "Nominal_Tagihan": 9500000,
+    "Tanggal_Invoice": "2025-10-17",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0051",
+    "ID_Perkara": "PRK-0047",
+    "Nominal_Tagihan": 3600000,
+    "Tanggal_Invoice": "2026-02-18",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0052",
+    "ID_Perkara": "PRK-0099",
+    "Nominal_Tagihan": 22750000,
+    "Tanggal_Invoice": "2026-02-12",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0053",
+    "ID_Perkara": "PRK-0020",
+    "Nominal_Tagihan": 1250000,
+    "Tanggal_Invoice": "2025-12-21",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0054",
+    "ID_Perkara": "PRK-0099",
+    "Nominal_Tagihan": 16250000,
+    "Tanggal_Invoice": "2025-11-30",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0055",
+    "ID_Perkara": "PRK-0049",
+    "Nominal_Tagihan": 28500000,
+    "Tanggal_Invoice": "2026-02-27",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0056",
+    "ID_Perkara": "PRK-0099",
+    "Nominal_Tagihan": 32500000,
+    "Tanggal_Invoice": "2025-10-09",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0057",
+    "ID_Perkara": "PRK-0047",
+    "Nominal_Tagihan": 12000000,
+    "Tanggal_Invoice": "2025-10-06",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0058",
+    "ID_Perkara": "PRK-0058",
+    "Nominal_Tagihan": 21500000,
+    "Tanggal_Invoice": "2025-08-21",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0059",
+    "ID_Perkara": "PRK-0061",
+    "Nominal_Tagihan": 39500000,
+    "Tanggal_Invoice": "2025-11-14",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0060",
+    "ID_Perkara": "PRK-0099",
+    "Nominal_Tagihan": 9750000,
+    "Tanggal_Invoice": "2025-11-07",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0061",
+    "ID_Perkara": "PRK-0026",
+    "Nominal_Tagihan": 17000000,
+    "Tanggal_Invoice": "2026-01-13",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0062",
+    "ID_Perkara": "PRK-0062",
+    "Nominal_Tagihan": 10500000,
+    "Tanggal_Invoice": "2025-08-11",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0063",
+    "ID_Perkara": "PRK-0067",
+    "Nominal_Tagihan": 19000000,
+    "Tanggal_Invoice": "2025-12-27",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0064",
+    "ID_Perkara": "PRK-0035",
+    "Nominal_Tagihan": 27650000,
+    "Tanggal_Invoice": "2025-09-01",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0065",
+    "ID_Perkara": "PRK-0012",
+    "Nominal_Tagihan": 6500000,
+    "Tanggal_Invoice": "2025-10-03",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0066",
+    "ID_Perkara": "PRK-0054",
+    "Nominal_Tagihan": 11750000,
+    "Tanggal_Invoice": "2025-10-31",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0067",
+    "ID_Perkara": "PRK-0050",
+    "Nominal_Tagihan": 2000000,
+    "Tanggal_Invoice": "2025-11-11",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0068",
+    "ID_Perkara": "PRK-0041",
+    "Nominal_Tagihan": 9500000,
+    "Tanggal_Invoice": "2025-12-01",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0069",
+    "ID_Perkara": "PRK-0005",
+    "Nominal_Tagihan": 2550000,
+    "Tanggal_Invoice": "2025-09-22",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0070",
+    "ID_Perkara": "PRK-0061",
+    "Nominal_Tagihan": 27650000,
+    "Tanggal_Invoice": "2026-05-19",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0071",
+    "ID_Perkara": "PRK-0033",
+    "Nominal_Tagihan": 6000000,
+    "Tanggal_Invoice": "2026-03-06",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0072",
+    "ID_Perkara": "PRK-0100",
+    "Nominal_Tagihan": 2850000,
+    "Tanggal_Invoice": "2026-01-20",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0073",
+    "ID_Perkara": "PRK-0007",
+    "Nominal_Tagihan": 39000000,
+    "Tanggal_Invoice": "2025-10-19",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0074",
+    "ID_Perkara": "PRK-0015",
+    "Nominal_Tagihan": 8400000,
+    "Tanggal_Invoice": "2025-08-20",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0075",
+    "ID_Perkara": "PRK-0066",
+    "Nominal_Tagihan": 9000000,
+    "Tanggal_Invoice": "2026-03-09",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0076",
+    "ID_Perkara": "PRK-0001",
+    "Nominal_Tagihan": 4950000,
+    "Tanggal_Invoice": "2026-01-18",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0077",
+    "ID_Perkara": "PRK-0086",
+    "Nominal_Tagihan": 4500000,
+    "Tanggal_Invoice": "2025-08-26",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0078",
+    "ID_Perkara": "PRK-0068",
+    "Nominal_Tagihan": 11250000,
+    "Tanggal_Invoice": "2025-11-03",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0079",
+    "ID_Perkara": "PRK-0082",
+    "Nominal_Tagihan": 6650000,
+    "Tanggal_Invoice": "2025-11-11",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0080",
+    "ID_Perkara": "PRK-0003",
+    "Nominal_Tagihan": 8700000,
+    "Tanggal_Invoice": "2026-04-17",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0081",
+    "ID_Perkara": "PRK-0094",
+    "Nominal_Tagihan": 18750000,
+    "Tanggal_Invoice": "2025-07-28",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0082",
+    "ID_Perkara": "PRK-0006",
+    "Nominal_Tagihan": 3000000,
+    "Tanggal_Invoice": "2025-08-15",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0083",
+    "ID_Perkara": "PRK-0023",
+    "Nominal_Tagihan": 20650000,
+    "Tanggal_Invoice": "2025-09-18",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0084",
+    "ID_Perkara": "PRK-0009",
+    "Nominal_Tagihan": 8750000,
+    "Tanggal_Invoice": "2026-05-03",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0085",
+    "ID_Perkara": "PRK-0006",
+    "Nominal_Tagihan": 10000000,
+    "Tanggal_Invoice": "2026-04-30",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0086",
+    "ID_Perkara": "PRK-0066",
+    "Nominal_Tagihan": 6300000,
+    "Tanggal_Invoice": "2025-08-16",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0087",
+    "ID_Perkara": "PRK-0005",
+    "Nominal_Tagihan": 8500000,
+    "Tanggal_Invoice": "2025-12-26",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0088",
+    "ID_Perkara": "PRK-0084",
+    "Nominal_Tagihan": 2700000,
+    "Tanggal_Invoice": "2026-01-02",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0089",
+    "ID_Perkara": "PRK-0056",
+    "Nominal_Tagihan": 27300000,
+    "Tanggal_Invoice": "2025-10-08",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0090",
+    "ID_Perkara": "PRK-0024",
+    "Nominal_Tagihan": 21350000,
+    "Tanggal_Invoice": "2025-09-09",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0091",
+    "ID_Perkara": "PRK-0035",
+    "Nominal_Tagihan": 19750000,
+    "Tanggal_Invoice": "2025-10-16",
+    "Metode_Pembayaran": "Transfer Bank",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0092",
+    "ID_Perkara": "PRK-0078",
+    "Nominal_Tagihan": 24000000,
+    "Tanggal_Invoice": "2025-08-15",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0093",
+    "ID_Perkara": "PRK-0014",
+    "Nominal_Tagihan": 14000000,
+    "Tanggal_Invoice": "2025-12-05",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0094",
+    "ID_Perkara": "PRK-0058",
+    "Nominal_Tagihan": 15049999,
+    "Tanggal_Invoice": "2026-02-25",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0095",
+    "ID_Perkara": "PRK-0058",
+    "Nominal_Tagihan": 10750000,
+    "Tanggal_Invoice": "2025-11-22",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0096",
+    "ID_Perkara": "PRK-0082",
+    "Nominal_Tagihan": 4750000,
+    "Tanggal_Invoice": "2026-04-13",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Belum Bayar"
+  },
+  {
+    "ID_Invoice": "INV-0097",
+    "ID_Perkara": "PRK-0066",
+    "Nominal_Tagihan": 9000000,
+    "Tanggal_Invoice": "2026-05-06",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0098",
+    "ID_Perkara": "PRK-0087",
+    "Nominal_Tagihan": 13650000,
+    "Tanggal_Invoice": "2026-05-04",
+    "Metode_Pembayaran": "Tunai",
+    "Status_Invoice": "Lunas"
+  },
+  {
+    "ID_Invoice": "INV-0099",
+    "ID_Perkara": "PRK-0031",
+    "Nominal_Tagihan": 9600000,
+    "Tanggal_Invoice": "2025-11-17",
+    "Metode_Pembayaran": "Kartu Kredit",
+    "Status_Invoice": "Jatuh Tempo"
+  },
+  {
+    "ID_Invoice": "INV-0100",
+    "ID_Perkara": "PRK-0005",
+    "Nominal_Tagihan": 8500000,
+    "Tanggal_Invoice": "2025-10-03",
+    "Metode_Pembayaran": "QRIS",
+    "Status_Invoice": "Belum Bayar"
+  }
+]

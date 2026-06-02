@@ -1,0 +1,902 @@
+[
+  {
+    "ID_Konsultasi": "KSL-0001",
+    "Nama_User": "Galih Purnomo",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 10,
+    "Tingkat_Akurasi_AI": 87.9,
+    "Durasi_Chat_Menit": 5,
+    "Kepuasan_User": 3.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0002",
+    "Nama_User": "Lina Mariana",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 2,
+    "Tingkat_Akurasi_AI": 98.3,
+    "Durasi_Chat_Menit": 9,
+    "Kepuasan_User": 4.1
+  },
+  {
+    "ID_Konsultasi": "KSL-0003",
+    "Nama_User": "Bella Safira",
+    "Topik_Hukum": "Warisan & Waris",
+    "Jumlah_Pertanyaan": 10,
+    "Tingkat_Akurasi_AI": 92.5,
+    "Durasi_Chat_Menit": 16,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0004",
+    "Nama_User": "Zulfa Amalia",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 15,
+    "Tingkat_Akurasi_AI": 82.6,
+    "Durasi_Chat_Menit": 57,
+    "Kepuasan_User": 4.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0005",
+    "Nama_User": "Cahyo Nugroho",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 10,
+    "Tingkat_Akurasi_AI": 87.7,
+    "Durasi_Chat_Menit": 41,
+    "Kepuasan_User": 4.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0006",
+    "Nama_User": "Gita Rahayu",
+    "Topik_Hukum": "Perceraian & Keluarga",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 76.0,
+    "Durasi_Chat_Menit": 44,
+    "Kepuasan_User": 3.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0007",
+    "Nama_User": "Putri Handayani",
+    "Topik_Hukum": "Hukum Pidana Umum",
+    "Jumlah_Pertanyaan": 9,
+    "Tingkat_Akurasi_AI": 72.1,
+    "Durasi_Chat_Menit": 2,
+    "Kepuasan_User": 3.8
+  },
+  {
+    "ID_Konsultasi": "KSL-0008",
+    "Nama_User": "Toni Setiadi",
+    "Topik_Hukum": "Warisan & Waris",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 78.3,
+    "Durasi_Chat_Menit": 16,
+    "Kepuasan_User": 3.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0009",
+    "Nama_User": "Taufik Hidayat",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 2,
+    "Tingkat_Akurasi_AI": 89.6,
+    "Durasi_Chat_Menit": 18,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0010",
+    "Nama_User": "Pandu Wirawan",
+    "Topik_Hukum": "Warisan & Waris",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 92.9,
+    "Durasi_Chat_Menit": 14,
+    "Kepuasan_User": 3.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0011",
+    "Nama_User": "Juliana Putri",
+    "Topik_Hukum": "Perceraian & Keluarga",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 74.2,
+    "Durasi_Chat_Menit": 19,
+    "Kepuasan_User": 4.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0012",
+    "Nama_User": "Eka Putri",
+    "Topik_Hukum": "PHK & Ketenagakerjaan",
+    "Jumlah_Pertanyaan": 3,
+    "Tingkat_Akurasi_AI": 92.6,
+    "Durasi_Chat_Menit": 40,
+    "Kepuasan_User": 4.5
+  },
+  {
+    "ID_Konsultasi": "KSL-0013",
+    "Nama_User": "Lina Mariana",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 73.5,
+    "Durasi_Chat_Menit": 46,
+    "Kepuasan_User": 3.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0014",
+    "Nama_User": "Arif Budiman",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 9,
+    "Tingkat_Akurasi_AI": 85.4,
+    "Durasi_Chat_Menit": 30,
+    "Kepuasan_User": 3.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0015",
+    "Nama_User": "Citra Dewi",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 12,
+    "Tingkat_Akurasi_AI": 79.2,
+    "Durasi_Chat_Menit": 18,
+    "Kepuasan_User": 3.1
+  },
+  {
+    "ID_Konsultasi": "KSL-0016",
+    "Nama_User": "Ogi Ramadan",
+    "Topik_Hukum": "Warisan & Waris",
+    "Jumlah_Pertanyaan": 10,
+    "Tingkat_Akurasi_AI": 97.1,
+    "Durasi_Chat_Menit": 50,
+    "Kepuasan_User": 4.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0017",
+    "Nama_User": "Sari Wulandari",
+    "Topik_Hukum": "Warisan & Waris",
+    "Jumlah_Pertanyaan": 1,
+    "Tingkat_Akurasi_AI": 91.7,
+    "Durasi_Chat_Menit": 13,
+    "Kepuasan_User": 3.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0018",
+    "Nama_User": "Qisthi Nabila",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 15,
+    "Tingkat_Akurasi_AI": 77.9,
+    "Durasi_Chat_Menit": 39,
+    "Kepuasan_User": 3.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0019",
+    "Nama_User": "Galih Purnomo",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 79.9,
+    "Durasi_Chat_Menit": 23,
+    "Kepuasan_User": 3.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0020",
+    "Nama_User": "Gita Rahayu",
+    "Topik_Hukum": "Hukum Pidana Umum",
+    "Jumlah_Pertanyaan": 6,
+    "Tingkat_Akurasi_AI": 81.7,
+    "Durasi_Chat_Menit": 33,
+    "Kepuasan_User": 3.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0021",
+    "Nama_User": "Arif Budiman",
+    "Topik_Hukum": "Hukum Bisnis",
+    "Jumlah_Pertanyaan": 1,
+    "Tingkat_Akurasi_AI": 83.0,
+    "Durasi_Chat_Menit": 22,
+    "Kepuasan_User": 3.5
+  },
+  {
+    "ID_Konsultasi": "KSL-0022",
+    "Nama_User": "Hendra Wijaya",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 84.7,
+    "Durasi_Chat_Menit": 2,
+    "Kepuasan_User": 4.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0023",
+    "Nama_User": "Juliana Putri",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 7,
+    "Tingkat_Akurasi_AI": 71.5,
+    "Durasi_Chat_Menit": 35,
+    "Kepuasan_User": 3.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0024",
+    "Nama_User": "Yoga Pratama",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 82.6,
+    "Durasi_Chat_Menit": 5,
+    "Kepuasan_User": 3.4
+  },
+  {
+    "ID_Konsultasi": "KSL-0025",
+    "Nama_User": "Kevin Hartono",
+    "Topik_Hukum": "Hukum Pidana Umum",
+    "Jumlah_Pertanyaan": 15,
+    "Tingkat_Akurasi_AI": 78.2,
+    "Durasi_Chat_Menit": 58,
+    "Kepuasan_User": 4.4
+  },
+  {
+    "ID_Konsultasi": "KSL-0026",
+    "Nama_User": "Hendra Wijaya",
+    "Topik_Hukum": "PHK & Ketenagakerjaan",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 87.4,
+    "Durasi_Chat_Menit": 17,
+    "Kepuasan_User": 4.4
+  },
+  {
+    "ID_Konsultasi": "KSL-0027",
+    "Nama_User": "Umi Kalsum",
+    "Topik_Hukum": "Hukum Bisnis",
+    "Jumlah_Pertanyaan": 1,
+    "Tingkat_Akurasi_AI": 85.7,
+    "Durasi_Chat_Menit": 7,
+    "Kepuasan_User": 3.4
+  },
+  {
+    "ID_Konsultasi": "KSL-0028",
+    "Nama_User": "Hendra Wijaya",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 2,
+    "Tingkat_Akurasi_AI": 88.5,
+    "Durasi_Chat_Menit": 11,
+    "Kepuasan_User": 4.0
+  },
+  {
+    "ID_Konsultasi": "KSL-0029",
+    "Nama_User": "Umar Faris",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 9,
+    "Tingkat_Akurasi_AI": 90.1,
+    "Durasi_Chat_Menit": 28,
+    "Kepuasan_User": 4.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0030",
+    "Nama_User": "Fitria Rahmawati",
+    "Topik_Hukum": "Perceraian & Keluarga",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 85.7,
+    "Durasi_Chat_Menit": 26,
+    "Kepuasan_User": 3.4
+  },
+  {
+    "ID_Konsultasi": "KSL-0031",
+    "Nama_User": "Nina Amelia",
+    "Topik_Hukum": "Hukum Bisnis",
+    "Jumlah_Pertanyaan": 12,
+    "Tingkat_Akurasi_AI": 95.1,
+    "Durasi_Chat_Menit": 57,
+    "Kepuasan_User": 3.1
+  },
+  {
+    "ID_Konsultasi": "KSL-0032",
+    "Nama_User": "Zahra Aulia",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 6,
+    "Tingkat_Akurasi_AI": 96.6,
+    "Durasi_Chat_Menit": 34,
+    "Kepuasan_User": 3.5
+  },
+  {
+    "ID_Konsultasi": "KSL-0033",
+    "Nama_User": "Ahmad Fauzi",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 12,
+    "Tingkat_Akurasi_AI": 78.5,
+    "Durasi_Chat_Menit": 39,
+    "Kepuasan_User": 4.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0034",
+    "Nama_User": "Rendi Kurnia",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 74.2,
+    "Durasi_Chat_Menit": 36,
+    "Kepuasan_User": 4.0
+  },
+  {
+    "ID_Konsultasi": "KSL-0035",
+    "Nama_User": "Wahyu Saputra",
+    "Topik_Hukum": "Hukum Bisnis",
+    "Jumlah_Pertanyaan": 13,
+    "Tingkat_Akurasi_AI": 85.5,
+    "Durasi_Chat_Menit": 31,
+    "Kepuasan_User": 4.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0036",
+    "Nama_User": "Maya Sari",
+    "Topik_Hukum": "Perceraian & Keluarga",
+    "Jumlah_Pertanyaan": 10,
+    "Tingkat_Akurasi_AI": 80.9,
+    "Durasi_Chat_Menit": 56,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0037",
+    "Nama_User": "Citra Dewi",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 12,
+    "Tingkat_Akurasi_AI": 83.5,
+    "Durasi_Chat_Menit": 60,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0038",
+    "Nama_User": "Zulfa Amalia",
+    "Topik_Hukum": "Hukum Pidana Umum",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 97.5,
+    "Durasi_Chat_Menit": 10,
+    "Kepuasan_User": 4.0
+  },
+  {
+    "ID_Konsultasi": "KSL-0039",
+    "Nama_User": "Muhamad Iqbal",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 72.9,
+    "Durasi_Chat_Menit": 56,
+    "Kepuasan_User": 3.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0040",
+    "Nama_User": "Irfan Setiawan",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 1,
+    "Tingkat_Akurasi_AI": 90.6,
+    "Durasi_Chat_Menit": 28,
+    "Kepuasan_User": 4.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0041",
+    "Nama_User": "Joko Susilo",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 92.3,
+    "Durasi_Chat_Menit": 18,
+    "Kepuasan_User": 3.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0042",
+    "Nama_User": "Toni Setiadi",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 72.3,
+    "Durasi_Chat_Menit": 23,
+    "Kepuasan_User": 4.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0043",
+    "Nama_User": "Juliana Putri",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 6,
+    "Tingkat_Akurasi_AI": 87.9,
+    "Durasi_Chat_Menit": 58,
+    "Kepuasan_User": 4.5
+  },
+  {
+    "ID_Konsultasi": "KSL-0044",
+    "Nama_User": "Juliana Putri",
+    "Topik_Hukum": "PHK & Ketenagakerjaan",
+    "Jumlah_Pertanyaan": 10,
+    "Tingkat_Akurasi_AI": 71.9,
+    "Durasi_Chat_Menit": 42,
+    "Kepuasan_User": 4.4
+  },
+  {
+    "ID_Konsultasi": "KSL-0045",
+    "Nama_User": "Taufik Hidayat",
+    "Topik_Hukum": "Perceraian & Keluarga",
+    "Jumlah_Pertanyaan": 12,
+    "Tingkat_Akurasi_AI": 72.6,
+    "Durasi_Chat_Menit": 8,
+    "Kepuasan_User": 4.5
+  },
+  {
+    "ID_Konsultasi": "KSL-0046",
+    "Nama_User": "Umar Faris",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 74.7,
+    "Durasi_Chat_Menit": 21,
+    "Kepuasan_User": 4.8
+  },
+  {
+    "ID_Konsultasi": "KSL-0047",
+    "Nama_User": "Citra Dewi",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 13,
+    "Tingkat_Akurasi_AI": 71.6,
+    "Durasi_Chat_Menit": 24,
+    "Kepuasan_User": 3.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0048",
+    "Nama_User": "Joko Susilo",
+    "Topik_Hukum": "Perceraian & Keluarga",
+    "Jumlah_Pertanyaan": 9,
+    "Tingkat_Akurasi_AI": 81.7,
+    "Durasi_Chat_Menit": 45,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0049",
+    "Nama_User": "Kartini Lestari",
+    "Topik_Hukum": "Hukum Pidana Umum",
+    "Jumlah_Pertanyaan": 2,
+    "Tingkat_Akurasi_AI": 87.4,
+    "Durasi_Chat_Menit": 26,
+    "Kepuasan_User": 4.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0050",
+    "Nama_User": "Putri Handayani",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 15,
+    "Tingkat_Akurasi_AI": 86.6,
+    "Durasi_Chat_Menit": 16,
+    "Kepuasan_User": 3.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0051",
+    "Nama_User": "Rizky Maulana",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 5,
+    "Tingkat_Akurasi_AI": 89.0,
+    "Durasi_Chat_Menit": 59,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0052",
+    "Nama_User": "Taufik Hidayat",
+    "Topik_Hukum": "Hukum Bisnis",
+    "Jumlah_Pertanyaan": 3,
+    "Tingkat_Akurasi_AI": 72.1,
+    "Durasi_Chat_Menit": 24,
+    "Kepuasan_User": 5.0
+  },
+  {
+    "ID_Konsultasi": "KSL-0053",
+    "Nama_User": "Umi Kalsum",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 12,
+    "Tingkat_Akurasi_AI": 77.1,
+    "Durasi_Chat_Menit": 56,
+    "Kepuasan_User": 3.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0054",
+    "Nama_User": "Zulfa Amalia",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 2,
+    "Tingkat_Akurasi_AI": 76.8,
+    "Durasi_Chat_Menit": 38,
+    "Kepuasan_User": 3.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0055",
+    "Nama_User": "Taufik Hidayat",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 1,
+    "Tingkat_Akurasi_AI": 97.9,
+    "Durasi_Chat_Menit": 44,
+    "Kepuasan_User": 3.8
+  },
+  {
+    "ID_Konsultasi": "KSL-0056",
+    "Nama_User": "Ahmad Fauzi",
+    "Topik_Hukum": "Warisan & Waris",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 89.5,
+    "Durasi_Chat_Menit": 49,
+    "Kepuasan_User": 4.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0057",
+    "Nama_User": "Nina Amelia",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 95.8,
+    "Durasi_Chat_Menit": 20,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0058",
+    "Nama_User": "Ogi Ramadan",
+    "Topik_Hukum": "Warisan & Waris",
+    "Jumlah_Pertanyaan": 13,
+    "Tingkat_Akurasi_AI": 80.0,
+    "Durasi_Chat_Menit": 42,
+    "Kepuasan_User": 3.4
+  },
+  {
+    "ID_Konsultasi": "KSL-0059",
+    "Nama_User": "Rizky Maulana",
+    "Topik_Hukum": "Hukum Pidana Umum",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 72.8,
+    "Durasi_Chat_Menit": 42,
+    "Kepuasan_User": 4.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0060",
+    "Nama_User": "Umi Kalsum",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 1,
+    "Tingkat_Akurasi_AI": 86.5,
+    "Durasi_Chat_Menit": 48,
+    "Kepuasan_User": 3.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0061",
+    "Nama_User": "Taufik Hidayat",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 12,
+    "Tingkat_Akurasi_AI": 81.8,
+    "Durasi_Chat_Menit": 14,
+    "Kepuasan_User": 3.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0062",
+    "Nama_User": "Juliana Putri",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 9,
+    "Tingkat_Akurasi_AI": 84.3,
+    "Durasi_Chat_Menit": 19,
+    "Kepuasan_User": 4.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0063",
+    "Nama_User": "Rizky Maulana",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 13,
+    "Tingkat_Akurasi_AI": 78.4,
+    "Durasi_Chat_Menit": 57,
+    "Kepuasan_User": 3.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0064",
+    "Nama_User": "Hendra Wijaya",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 2,
+    "Tingkat_Akurasi_AI": 74.0,
+    "Durasi_Chat_Menit": 16,
+    "Kepuasan_User": 4.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0065",
+    "Nama_User": "Vera Octavia",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 92.9,
+    "Durasi_Chat_Menit": 25,
+    "Kepuasan_User": 3.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0066",
+    "Nama_User": "Arif Budiman",
+    "Topik_Hukum": "PHK & Ketenagakerjaan",
+    "Jumlah_Pertanyaan": 5,
+    "Tingkat_Akurasi_AI": 85.3,
+    "Durasi_Chat_Menit": 31,
+    "Kepuasan_User": 3.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0067",
+    "Nama_User": "Windi Rahayu",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 10,
+    "Tingkat_Akurasi_AI": 80.9,
+    "Durasi_Chat_Menit": 42,
+    "Kepuasan_User": 4.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0068",
+    "Nama_User": "Gita Rahayu",
+    "Topik_Hukum": "Perceraian & Keluarga",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 70.7,
+    "Durasi_Chat_Menit": 58,
+    "Kepuasan_User": 4.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0069",
+    "Nama_User": "Vina Anggraini",
+    "Topik_Hukum": "Warisan & Waris",
+    "Jumlah_Pertanyaan": 4,
+    "Tingkat_Akurasi_AI": 88.5,
+    "Durasi_Chat_Menit": 42,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0070",
+    "Nama_User": "Toni Setiadi",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 81.6,
+    "Durasi_Chat_Menit": 10,
+    "Kepuasan_User": 3.1
+  },
+  {
+    "ID_Konsultasi": "KSL-0071",
+    "Nama_User": "Citra Dewi",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 73.3,
+    "Durasi_Chat_Menit": 17,
+    "Kepuasan_User": 4.8
+  },
+  {
+    "ID_Konsultasi": "KSL-0072",
+    "Nama_User": "Indra Permana",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 80.6,
+    "Durasi_Chat_Menit": 49,
+    "Kepuasan_User": 4.4
+  },
+  {
+    "ID_Konsultasi": "KSL-0073",
+    "Nama_User": "Juliana Putri",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 10,
+    "Tingkat_Akurasi_AI": 91.2,
+    "Durasi_Chat_Menit": 11,
+    "Kepuasan_User": 4.8
+  },
+  {
+    "ID_Konsultasi": "KSL-0074",
+    "Nama_User": "Qisthi Nabila",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 83.9,
+    "Durasi_Chat_Menit": 28,
+    "Kepuasan_User": 4.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0075",
+    "Nama_User": "Sari Wulandari",
+    "Topik_Hukum": "PHK & Ketenagakerjaan",
+    "Jumlah_Pertanyaan": 12,
+    "Tingkat_Akurasi_AI": 80.6,
+    "Durasi_Chat_Menit": 30,
+    "Kepuasan_User": 3.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0076",
+    "Nama_User": "Putri Handayani",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 2,
+    "Tingkat_Akurasi_AI": 98.0,
+    "Durasi_Chat_Menit": 25,
+    "Kepuasan_User": 4.1
+  },
+  {
+    "ID_Konsultasi": "KSL-0077",
+    "Nama_User": "Qisthi Nabila",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 1,
+    "Tingkat_Akurasi_AI": 81.3,
+    "Durasi_Chat_Menit": 14,
+    "Kepuasan_User": 4.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0078",
+    "Nama_User": "Eko Prasetyo",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 76.0,
+    "Durasi_Chat_Menit": 42,
+    "Kepuasan_User": 4.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0079",
+    "Nama_User": "Budi Santoso",
+    "Topik_Hukum": "PHK & Ketenagakerjaan",
+    "Jumlah_Pertanyaan": 13,
+    "Tingkat_Akurasi_AI": 79.5,
+    "Durasi_Chat_Menit": 10,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0080",
+    "Nama_User": "Nanda Pratama",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 91.8,
+    "Durasi_Chat_Menit": 15,
+    "Kepuasan_User": 4.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0081",
+    "Nama_User": "Ogi Ramadan",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 13,
+    "Tingkat_Akurasi_AI": 74.2,
+    "Durasi_Chat_Menit": 59,
+    "Kepuasan_User": 4.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0082",
+    "Nama_User": "Sari Wulandari",
+    "Topik_Hukum": "Hukum Pidana Umum",
+    "Jumlah_Pertanyaan": 3,
+    "Tingkat_Akurasi_AI": 85.4,
+    "Durasi_Chat_Menit": 53,
+    "Kepuasan_User": 3.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0083",
+    "Nama_User": "Rendi Kurnia",
+    "Topik_Hukum": "PHK & Ketenagakerjaan",
+    "Jumlah_Pertanyaan": 3,
+    "Tingkat_Akurasi_AI": 70.4,
+    "Durasi_Chat_Menit": 52,
+    "Kepuasan_User": 4.6
+  },
+  {
+    "ID_Konsultasi": "KSL-0084",
+    "Nama_User": "Muhamad Iqbal",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 1,
+    "Tingkat_Akurasi_AI": 75.0,
+    "Durasi_Chat_Menit": 5,
+    "Kepuasan_User": 3.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0085",
+    "Nama_User": "Bella Safira",
+    "Topik_Hukum": "Hukum Bisnis",
+    "Jumlah_Pertanyaan": 2,
+    "Tingkat_Akurasi_AI": 91.3,
+    "Durasi_Chat_Menit": 32,
+    "Kepuasan_User": 3.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0086",
+    "Nama_User": "Yusuf Habibi",
+    "Topik_Hukum": "Hukum Bisnis",
+    "Jumlah_Pertanyaan": 10,
+    "Tingkat_Akurasi_AI": 73.1,
+    "Durasi_Chat_Menit": 34,
+    "Kepuasan_User": 3.4
+  },
+  {
+    "ID_Konsultasi": "KSL-0087",
+    "Nama_User": "Oscar Dermawan",
+    "Topik_Hukum": "PHK & Ketenagakerjaan",
+    "Jumlah_Pertanyaan": 12,
+    "Tingkat_Akurasi_AI": 92.3,
+    "Durasi_Chat_Menit": 57,
+    "Kepuasan_User": 4.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0088",
+    "Nama_User": "Umi Kalsum",
+    "Topik_Hukum": "Sengketa Tanah",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 97.5,
+    "Durasi_Chat_Menit": 5,
+    "Kepuasan_User": 5.0
+  },
+  {
+    "ID_Konsultasi": "KSL-0089",
+    "Nama_User": "Arif Budiman",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 11,
+    "Tingkat_Akurasi_AI": 73.1,
+    "Durasi_Chat_Menit": 47,
+    "Kepuasan_User": 4.8
+  },
+  {
+    "ID_Konsultasi": "KSL-0090",
+    "Nama_User": "Eka Putri",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 6,
+    "Tingkat_Akurasi_AI": 87.3,
+    "Durasi_Chat_Menit": 6,
+    "Kepuasan_User": 3.3
+  },
+  {
+    "ID_Konsultasi": "KSL-0091",
+    "Nama_User": "Oscar Dermawan",
+    "Topik_Hukum": "Warisan & Waris",
+    "Jumlah_Pertanyaan": 9,
+    "Tingkat_Akurasi_AI": 90.3,
+    "Durasi_Chat_Menit": 26,
+    "Kepuasan_User": 5.0
+  },
+  {
+    "ID_Konsultasi": "KSL-0092",
+    "Nama_User": "Irfan Setiawan",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 8,
+    "Tingkat_Akurasi_AI": 84.4,
+    "Durasi_Chat_Menit": 29,
+    "Kepuasan_User": 3.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0093",
+    "Nama_User": "Toni Setiadi",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 88.7,
+    "Durasi_Chat_Menit": 58,
+    "Kepuasan_User": 4.5
+  },
+  {
+    "ID_Konsultasi": "KSL-0094",
+    "Nama_User": "Vera Octavia",
+    "Topik_Hukum": "Perceraian & Keluarga",
+    "Jumlah_Pertanyaan": 7,
+    "Tingkat_Akurasi_AI": 82.9,
+    "Durasi_Chat_Menit": 16,
+    "Kepuasan_User": 3.8
+  },
+  {
+    "ID_Konsultasi": "KSL-0095",
+    "Nama_User": "Eko Prasetyo",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 7,
+    "Tingkat_Akurasi_AI": 90.8,
+    "Durasi_Chat_Menit": 22,
+    "Kepuasan_User": 3.9
+  },
+  {
+    "ID_Konsultasi": "KSL-0096",
+    "Nama_User": "Rendi Kurnia",
+    "Topik_Hukum": "Pencemaran Nama Baik ITE",
+    "Jumlah_Pertanyaan": 6,
+    "Tingkat_Akurasi_AI": 97.2,
+    "Durasi_Chat_Menit": 45,
+    "Kepuasan_User": 4.8
+  },
+  {
+    "ID_Konsultasi": "KSL-0097",
+    "Nama_User": "Eka Putri",
+    "Topik_Hukum": "Wanprestasi Kontrak",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 72.4,
+    "Durasi_Chat_Menit": 29,
+    "Kepuasan_User": 3.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0098",
+    "Nama_User": "Windi Rahayu",
+    "Topik_Hukum": "Hak Cuti Pekerja",
+    "Jumlah_Pertanyaan": 13,
+    "Tingkat_Akurasi_AI": 73.7,
+    "Durasi_Chat_Menit": 5,
+    "Kepuasan_User": 4.2
+  },
+  {
+    "ID_Konsultasi": "KSL-0099",
+    "Nama_User": "Kevin Hartono",
+    "Topik_Hukum": "Hukum Bisnis",
+    "Jumlah_Pertanyaan": 6,
+    "Tingkat_Akurasi_AI": 89.1,
+    "Durasi_Chat_Menit": 28,
+    "Kepuasan_User": 3.7
+  },
+  {
+    "ID_Konsultasi": "KSL-0100",
+    "Nama_User": "Rendi Kurnia",
+    "Topik_Hukum": "Perhitungan Pesangon",
+    "Jumlah_Pertanyaan": 14,
+    "Tingkat_Akurasi_AI": 96.1,
+    "Durasi_Chat_Menit": 5,
+    "Kepuasan_User": 4.9
+  }
+]
